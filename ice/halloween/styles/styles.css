@@ -1,0 +1,87 @@
+/* Add your CSS here to style your halloween page */
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Eater&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-image: url("../images/halloween.png");
+    background-size: 100% 720px;
+    color: #FFCCCC;
+    -webkit-text-stroke: 4px #000000;
+    paint-order: stroke fill;
+    font-family: "Eater";
+    margin: 0;
+
+}
+
+h1 {
+    text-align: center;
+    display: absolute;
+    margin: 0 auto;
+}
+
+main {
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+main section {
+    margin: 20px;
+    text-align: center;
+    display: inline-block;
+    flex-direction: column;
+
+
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    overflow: hidden;
+    max-height: 80px;
+    transition: max-height 0.7s ease-in-out;
+}
+
+section:hover {
+    max-height: 500px;
+
+}
+
+
+
+
+
+img {
+    width: 0px;
+}
+
+section {
+    background-color: #000000;
+
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    list-style-type: none;
+
+}
+
+li {
+    padding: 20px 100px;
+    background-color: #00000090;
+    transition: 0.3s;
+}
+
+li:hover {
+    background-color: #009020C0;
+
+}
+
+li:hover :nth-child(3) {
+    opacity: 100%;
+}
+
+footer {
+    margin-top: 100px;
+}

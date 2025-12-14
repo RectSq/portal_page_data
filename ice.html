@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #iframe {
+            margin: 0 auto;
+        }
+
+
+
+        .text {
+            margin: 0 10%;
+            background-color: var(--col1);
+            padding-left: 10px;
+        }
+
+        h3 {
+            width: 50%;
+        }
+
+        .center {
+            display: flex;
+            margin: 0 auto;
+            width: 100%;
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const queryString = window.location.search;
+            const urlParams = new URLSearchParams(queryString);
+            const clickedBoxId = urlParams.get('id');
+
+            const iceProjects = [
+                { title: "Apostle Spotlight", description: "A project that uses knowledge on background image, images and grids to make 2 distinct grid areas. Uses knowledge of resizing indivdual elements in a grid", url: "ice/apostle_spotlight/apostles.html" },
+                { title: "Favorite Devotional", description: "Project uses baisc tables, styling, uses gradiants, and basic form elements to store infromation in the URL", url: "ice/favorite_devo/favdevo.html" },
+                { title: "Christ Gallery", description: "Uses images that are properly sized for web use. has two image sets, one for thumbnails, and one for the full image view.", url: "ice/gallery/gallery.html" },
+                { title: "Country Flags", description: "using gird to create some countries flags, as well as path to make the star", url: "ice/grid_flags/flags.html" },
+                { title: "Halloween", description: "Use basic transitions to stlye content and to hide content", url: "ice/halloween/index.html" },
+                { title: "Positioning", description: "Use CSS positioing methods to position many objects to meet the diagram", url: "ice/positioning/positioning.html" },
+                { title: "Prophet Card", description: "using many different styles on elements while keeping a cohesive design. while properly styling around an image.", url: "ice/prophet_cards/nelson.html" },
+                { title: "Signup", description: "A styled form element that you can close the contents of. complex styling used to make elements of the same parent appear in radically different positions", url: "ice/signup/signup.html" },
+            ];
+
+            // --- Find Elements AFTER the page has loaded ---
+            const titleElement = document.getElementById('title');
+            const descriptionElement = document.getElementById('description');
+            const iframeElement = document.getElementById('iframe');
+
+            // --- Check if the ID is valid and exists in the array ---
+            if (clickedBoxId !== null && iceProjects[clickedBoxId]) {
+                // We found a valid project!
+                const project = iceProjects[clickedBoxId];
+
+                titleElement.textContent = project.title;
+                descriptionElement.textContent = project.description;
+                iframeElement.src = project.url;
+
+            } else {
+                // Handle cases where the ID is missing or not in the array
+                titleElement.textContent = "Project Not Found";
+                descriptionElement.textContent = "The requested project ID is invalid or missing.";
+                //iframeElement.style.display = 'none'; // Hide the iframe
+            }
+        });
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <!-- Assuming logo.jpeg exists -->
+        <img src="logo.jpeg" alt="logo img">
+        <a href="index.html">Projects</a>
+    </header>
+    <div class="spacer"></div>
+    <main>
+        <div class="text">
+            <h1 id="title"></h1>
+            <h3 id="description"></h3>
+        </div>
+        <div class="center"><iframe id="iframe" style="width: 80%; height: 600px; text-align: center;"></iframe></div>
+
+
+    </main>
+    <div class="spacer"></div>
+    <footer>
+        <a>&copy; Clark C</a>
+    </footer>
+</body>
+
+</html>

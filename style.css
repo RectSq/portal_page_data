@@ -1,0 +1,171 @@
+:root {
+    --col1: #EAF0CE;
+    --col2: #C0C5C1;
+    --col3: #7D8491;
+    --col4: #574B60;
+    --col5: #3F334D;
+    --logo: #FFF8EB;
+    font-family: "Roboto";
+
+}
+
+body {
+
+    background-color: var(--col5);
+
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+
+}
+
+header {
+    display: flex;
+    /* Aligns logo and nav side-by-side or stacked cleanly */
+    flex-direction: column;
+    /* Stack logo on top, nav on bottom */
+    align-items: center;
+    /* Center everything */
+    width: 100%;
+    background-color: var(--logo);
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-bottom: 10px;
+    /* Space below the nav bar */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* Adds a subtle shadow */
+}
+
+header img {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 150px;
+    max-width: 300px;
+}
+
+/* Container for the navigation buttons */
+header nav {
+    display: flex;
+    gap: 20px;
+    /* Adds space between buttons */
+    flex-wrap: wrap;
+    /* Allows buttons to wrap on small screens */
+    justify-content: center;
+}
+
+/* Styling for the buttons */
+header a {
+    text-decoration: none;
+    background-color: var(--col4);
+    color: var(--col1);
+    /* Light text on dark button */
+    padding: 10px 20px;
+    border-radius: 5px;
+    /* Rounded corners */
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 2px solid var(--col4);
+}
+
+/* Hover effect */
+header a:hover {
+    background-color: var(--col5);
+    transform: translateY(-2px);
+    /* Slight lift effect */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Active/Current page style (Optional) */
+header a:active {
+    transform: translateY(0);
+
+}
+
+.spacer {
+    width: 100%;
+    height: 200px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0px;
+    margin-top: 50px;
+    margin-left: 10px;
+    -webkit-text-stroke: 2px #FFFFFFAA;
+
+    paint-order: stroke fill;
+
+}
+
+main a {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 30px;
+}
+
+.carouselContainer {
+    display: block;
+    background-color: var(--col3);
+    margin: 0 auto;
+    margin-top: 40px;
+    padding-top: 15px;
+    border: 2px SOLID black;
+
+    width: 750px;
+    height: 320px;
+
+}
+
+#carousel {
+    display: flex;
+    width: 85%;
+    margin: 5px auto;
+    padding: 0 5px;
+    height: 250px;
+    align-items: center;
+    border: 2px SOLID black;
+
+
+    /* overflow: hidden; */
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+
+}
+
+.carouselItem {
+    scroll-snap-align: center;
+    background-color: lightgray;
+    flex-shrink: 0;
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid black;
+    transition: all .5s;
+    paint-order: stroke, fill;
+    position: relative;
+
+}
+
+
+.carouselItem img {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+
+.carouselItem:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 8px 4px #00000090;
+}

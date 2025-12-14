@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <!-- Add your devotional content here -->
+        <table class="greyGridTable" method="get">
+          <thead>
+            <tr>
+              <th>
+                Speaker</th>
+              <th>Location</th>
+              <th>Title</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Elder D. Todd Christofferson</td>
+              <td>Salt Lake City - Conference Center</td>
+              <td>
+
+                <a
+                  href="https://www.churchofjesuschrist.org/study/general-conference/2011/04/as-many-as-i-love-i-rebuke-and-chasten?lang=eng">
+                  “As Many as I Love, I Rebuke and Chasten”
+                </a>
+              </td>
+              <td>2011</td>
+            </tr>
+            <tr>
+              <td>President Russell M. Nelson</td>
+              <td>Salt Lake City - Conference Center</td>
+              <td><a href="https://www.churchofjesuschrist.org/study/general-conference/2023/10/51nelson?lang=eng">Think
+                  Celestial!</td>
+              <td>2023</td>
+            </tr>
+            <tr>
+              <td>Elder J. Devn Cornish</td>
+              <td>Salt Lake City - Conference Center</td>
+              <td>
+                <a
+                  href="https://www.churchofjesuschrist.org/study/general-conference/2016/10/am-i-good-enough-will-i-make-it?lang=eng">
+                  Am I Good Enough? Will I Make It?</a>
+              </td>
+              <td>2016</td>
+            </tr>
+          </tbody>
+        </table>.
+        <form post="post">
+          <fieldset>
+            <legend>New devotional</legend>
+            <p>
+              <label for="Speaker">Speaker:</label>
+              <input type="text" id="Speaker" name="devo_speaker" required>
+            </p>
+            <p>
+              <label for="Location" style="margin-left: 280px;">Location:</label>
+              <input type=" text" id="Location" name="devo_location" required>
+              <label for="Link" style="margin-left: 80px;">Link:</label>
+              <input type="url" id="Link" name="devo_link">
+            </p>
+            <p>
+              <label for="Title">Title:</label>
+              <input type="text" id="Title" name="devo_title" required>
+            </p>
+            <p>
+              <label for="Year">Year:</label>
+              <input type="text" id="Year" name="devo_year" required>
+            </p>
+            <p>
+              <button type="reset">Reset</button>
+              <button type="submit">Submit</button>
+            </p>
+          </fieldset>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

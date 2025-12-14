@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        /* Insert styles here */
+        body {
+            background-color: #E8ECED;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .spotlight {
+            border: 4px SOLID #000000;
+            border-radius: 15px;
+            margin: auto auto;
+            width: 900px;
+            height: 600px;
+            background-color: blueviolet;
+            background-image: url("images/christus.webp");
+            background-size: 130%;
+            background-position: -100px;
+            color: #E8ECED;
+            text-align: center;
+        }
+
+        .first {
+            display: grid;
+            grid-template-columns: 130px 150px 130px;
+            margin: 0 auto;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .first img {
+            border: 6px SOLID #E8ECED;
+            border-radius: 100%;
+            width: 100px;
+            height: 100px;
+        }
+
+        .first img:nth-child(2) {
+            width: 120px;
+            height: 120px;
+
+        }
+
+        .thetwelve {
+            display: grid;
+            margin: 0px 220px;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            gap: 10px;
+            justify-content: center;
+
+        }
+
+        .thetwelve img {
+            margin-bottom: 10px;
+            width: 80px;
+            height: 80px;
+            border-radius: 100%;
+            border: 6px SOLID #E8ECED;
+            align-self: center;
+            justify-self: center;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="spotlight">
+        <h1>First Presidency</h1>
+        <div class="first">
+            <img src="images/oaks.webp">
+            <img src="images/nelson.webp">
+            <img src="images/eyring.webp">
+        </div>
+        <h3>Quorum of the Twelve Apostles</h3>
+        <div class="thetwelve">
+            <img src="images/holland.webp">
+            <img src="images/uchtdorf.webp">
+            <img src="images/bednar.webp">
+            <img src="images/cook.webp">
+            <img src="images/christofferson.webp">
+            <img src="images/anderson.webp">
+            <img src="images/rasband.webp">
+            <img src="images/stevenson.webp">
+            <img src="images/renlund.webp">
+            <img src="images/gong.webp">
+            <img src="images/soares.webp">
+            <img src="images/kearon.webp">
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+Roboto. - https://fonts.google.com/specimen/Roboto
+Nova Square - https://fonts.google.com/specimen/Nova+Square
+BBH Sans Bogle - https://fonts.google.com/specimen/BBH+Sans+Bogle
+
+make a logo of 'C&C' where the '&' is raised like an exponent. Do this in a pixel art style using a palate from this image. using a palate of: 
+#EAF0CE, #C0C5C1, #7D8491, #574B60, #3F334D
